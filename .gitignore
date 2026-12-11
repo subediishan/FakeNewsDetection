@@ -1,0 +1,11 @@
+FakeNewsDetection/models/
+FakeNewsDetection/datasets/
+FakeNewsDetection/venv/
+*.safetensors
+*.pt
+*.bin
+.env
+venv/
+node_modules/
+.next/
+__pycache__/
